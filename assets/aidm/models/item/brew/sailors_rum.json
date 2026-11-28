@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "aidm:item/brew/sailors_rum"
+    "layer0": "aidm:item/brew/clear",
+    "layer1": "aidm:item/brew/sailors_rum"
   }
 }

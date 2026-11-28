@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "aidm:item/brew/guild_mead"
+    "layer0": "aidm:item/brew/clear",
+    "layer1": "aidm:item/brew/guild_mead"
   }
 }
