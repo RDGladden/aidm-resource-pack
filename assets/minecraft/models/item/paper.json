@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/paper"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 7320
+      },
+      "model": "aidm:item/guild/guild_seal"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7326
+      },
+      "model": "aidm:item/guild/clue"
+    }
+  ]
+}
