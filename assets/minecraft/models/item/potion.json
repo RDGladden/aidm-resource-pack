@@ -1,0 +1,57 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/potion_overlay",
+    "layer1": "minecraft:item/potion"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 7311
+      },
+      "model": "aidm:item/brew/guild_mead"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7312
+      },
+      "model": "aidm:item/brew/dwarven_stout"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7313
+      },
+      "model": "aidm:item/brew/elven_wine"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7314
+      },
+      "model": "aidm:item/brew/dragonfire_whiskey"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7315
+      },
+      "model": "aidm:item/brew/sailors_rum"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7316
+      },
+      "model": "aidm:item/brew/miners_ale"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7317
+      },
+      "model": "aidm:item/brew/giants_grog"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7318
+      },
+      "model": "aidm:item/brew/ghostlight_gin"
+    }
+  ]
+}
